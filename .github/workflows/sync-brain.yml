@@ -1,0 +1,82 @@
+name: Sync Content (Cerror-Brain & GitHub)
+
+on:
+  # 每 6 小时自动同步一次 Cerror-Brain 手记与 GitHub 原创仓库
+  schedule:
+    - cron: '0 */6 * * *'
+  # 支持在 GitHub Actions 页面手动一键同步
+  workflow_dispatch:
+  # 支持由 Cerror-Brain 推送事件触发即时同步
+  repository_dispatch:
+    types: [brain-updated]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-cerror-content
+  cancel-in-progress: true
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    outputs:
+      changed: ${{ steps.diff.outputs.changed }}
+    steps:
+      - name: Checkout www.cerror.cn
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: 'npm'
+
+      - name: Sync Cerror-Brain notes and images
+        env:
+          BRAIN_READ_TOKEN: ${{ secrets.BRAIN_READ_TOKEN }}
+        run: |
+          if [ -z "$BRAIN_READ_TOKEN" ]; then
+            echo "警告：未配置 BRAIN_READ_TOKEN，跳过 Cerror-Brain 同步。"
+          else
+            node scripts/sync-brain.mjs
+          fi
+
+      - name: Sync GitHub original repositories
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node scripts/sync-github.mjs
+
+      - name: Check for content updates
+        id: diff
+        run: |
+          if [ -n "$(git status --porcelain src/content/brain-notes.json src/content/github-repos.json public/brain-assets)" ]; then
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Verify TypeScript and production build
+        if: steps.diff.outputs.changed == 'true'
+        run: |
+          npm ci
+          npm run build
+
+      - name: Commit and push synced content
+        if: steps.diff.outputs.changed == 'true'
+        run: |
+          git config user.name "Cerror"
+          git config user.email "chijun192@gmail.com"
+          git add src/content/brain-notes.json src/content/github-repos.json public/brain-assets
+          git commit -m "chore: 自动同步手记与 GitHub 仓库数据"
+          git push origin main
+
+  # 注意：GitHub Actions 默认 GITHUB_TOKEN 推送的提交不会自动触发 on: push workflow，
+  # 因此这里直接串联调用 deploy.yml，保证同步完自动部署到阿里云 ECS。
+  deploy:
+    needs: sync
+    if: needs.sync.outputs.changed == 'true'
+    uses: ./.github/workflows/deploy.yml
+    secrets: inherit

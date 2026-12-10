@@ -1,10 +1,13 @@
 {
-  "name": "cerebro3d-homepage",
-  "version": "1.0.0",
-  "description": "Cerebro3D - 官方展示首页",
+  "name": "cerror-homepage",
+  "version": "2.0.0",
+  "description": "Cerror 个人网站 — 作品与手记",
   "type": "module",
   "scripts": {
     "dev": "vite",
+    "sync:brain": "node scripts/sync-brain.mjs",
+    "sync:github": "node scripts/sync-github.mjs",
+    "sync:all": "node scripts/sync-brain.mjs && node scripts/sync-github.mjs",
     "build": "tsc && vite build",
     "preview": "vite preview",
     "lint": "eslint src --ext ts,tsx --report-unused-disable-directives --max-warnings 0"
@@ -29,9 +32,9 @@
   },
   "author": "Cerror",
   "license": "MIT",
-  "homepage": "https://github.com/Cerrorr/Cerebro3D",
+  "homepage": "https://www.cerror.cn",
   "repository": {
     "type": "git",
-    "url": "https://github.com/Cerrorr/Cerebro3D.git"
+    "url": "https://github.com/CerrorJ/www.cerror.cn.git"
   }
-} 
+}

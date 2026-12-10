@@ -1,0 +1,74 @@
+/**
+ * @file tokens.scss
+ * @author Cerror
+ * @description Dieter Rams × Rauno Freiberg 光学中性双主题设计令牌
+ * @created 2026-12-09
+ * @updated 2026-12-09
+ */
+
+:root,
+[data-theme='light'] {
+  --bg-canvas: #f8f8f6;
+  --bg-recess: #efefed;
+  --bg-surface: #ffffff;
+  --bg-hover: rgba(17, 17, 17, 0.032);
+  --bg-code: #efefeb;
+
+  /* 对比深色硬件展台（浅色模式下形成物理器物反差） */
+  --bg-contrast: #141413;
+  --ink-contrast: #f4f4f0;
+  --ink-contrast-muted: #9a9a94;
+  --border-contrast: rgba(255, 255, 255, 0.1);
+
+  --ink-primary: #111111;
+  --ink-secondary: #5e5e5b;
+  --ink-muted: #8c8c86;
+
+  --border-subtle: rgba(17, 17, 17, 0.085);
+  --border-strong: rgba(17, 17, 17, 0.22);
+
+  /* 单一克制国际橙信号点 */
+  --accent: #e8471c;
+  --accent-soft: rgba(232, 71, 28, 0.12);
+
+  /* 线框画布颜色 */
+  --canvas-stroke: #111111;
+  --canvas-node: #111111;
+  --canvas-accent: #e8471c;
+
+  --font-sans: 'Helvetica Neue', -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC',
+    'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+  --font-mono: 'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  --ease-out-expo: cubic-bezier(0.19, 1, 0.22, 1);
+  --radius-plate: 12px;
+  --radius-sm: 6px;
+}
+
+[data-theme='dark'] {
+  --bg-canvas: #111110;
+  --bg-recess: #191917;
+  --bg-surface: #1b1b19;
+  --bg-hover: rgba(242, 242, 238, 0.045);
+  --bg-code: #1d1d1b;
+
+  /* 暗色模式下的精密黑面展台 */
+  --bg-contrast: #090908;
+  --ink-contrast: #f2f2ee;
+  --ink-contrast-muted: #8e8e88;
+  --border-contrast: rgba(242, 242, 238, 0.12);
+
+  --ink-primary: #f2f2ee;
+  --ink-secondary: #a2a29c;
+  --ink-muted: #6e6e68;
+
+  --border-subtle: rgba(242, 242, 238, 0.095);
+  --border-strong: rgba(242, 242, 238, 0.26);
+
+  --accent: #f05a30;
+  --accent-soft: rgba(240, 90, 48, 0.18);
+
+  --canvas-stroke: #e8e8e2;
+  --canvas-node: #f2f2ee;
+  --canvas-accent: #f05a30;
+}
