@@ -4,6 +4,39 @@
   "count": 5,
   "repos": [
     {
+      "name": "linepin",
+      "fullName": "CerrorJ/linepin",
+      "description": "Linepin · 拾线 — 面向个人与小团队的本机 AI 开发工作台",
+      "language": "",
+      "topics": [],
+      "stars": 0,
+      "repoUrl": "https://github.com/CerrorJ/linepin",
+      "createdYear": "2026",
+      "pushedAt": "2026-12-10"
+    },
+    {
+      "name": "Agent-Team",
+      "fullName": "CerrorJ/Agent-Team",
+      "description": "",
+      "language": "TypeScript",
+      "topics": [],
+      "stars": 0,
+      "repoUrl": "https://github.com/CerrorJ/Agent-Team",
+      "createdYear": "2026",
+      "pushedAt": "2026-12-10"
+    },
+    {
+      "name": "vue3-three-editor",
+      "fullName": "CerrorJ/vue3-three-editor",
+      "description": "",
+      "language": "TypeScript",
+      "topics": [],
+      "stars": 0,
+      "repoUrl": "https://github.com/CerrorJ/vue3-three-editor",
+      "createdYear": "2025",
+      "pushedAt": "2026-12-10"
+    },
+    {
       "name": "cerror-skills-tools-agents",
       "fullName": "CerrorJ/cerror-skills-tools-agents",
       "description": "个人 Skills、Tools 与 Agents 资源目录，按用途整理技能、实用工具和 Agent 开发及协作项目。",
@@ -15,28 +48,6 @@
       "pushedAt": "2026-12-09"
     },
     {
-      "name": "linepin",
-      "fullName": "CerrorJ/linepin",
-      "description": "纬舟 WeftPilot · AI 团队桌面工作台：让 AI 团队，有序抵达。",
-      "language": "",
-      "topics": [],
-      "stars": 0,
-      "repoUrl": "https://github.com/CerrorJ/linepin",
-      "createdYear": "2026",
-      "pushedAt": "2026-11-14"
-    },
-    {
-      "name": "Agent-Team",
-      "fullName": "CerrorJ/Agent-Team",
-      "description": "",
-      "language": "TypeScript",
-      "topics": [],
-      "stars": 0,
-      "repoUrl": "https://github.com/CerrorJ/Agent-Team",
-      "createdYear": "2026",
-      "pushedAt": "2026-11-14"
-    },
-    {
       "name": "Cerebro3D",
       "fullName": "CerrorJ/Cerebro3D",
       "description": "一个强大的基于 React Three Fiber 的在线 3D 编辑器",
@@ -46,17 +57,6 @@
       "repoUrl": "https://github.com/CerrorJ/Cerebro3D",
       "createdYear": "2025",
       "pushedAt": "2025-09-16"
-    },
-    {
-      "name": "vue3-three-editor",
-      "fullName": "CerrorJ/vue3-three-editor",
-      "description": "",
-      "language": "TypeScript",
-      "topics": [],
-      "stars": 0,
-      "repoUrl": "https://github.com/CerrorJ/vue3-three-editor",
-      "createdYear": "2025",
-      "pushedAt": "2025-03-24"
     }
   ]
 }
