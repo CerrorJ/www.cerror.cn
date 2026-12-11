@@ -1,7 +1,7 @@
 /**
  * @file WeaveDiagram.tsx
  * @author Cerror
- * @description 纬舟 WeftPilot 极简编织路径矢量标本图（呼应“编织协作路径、有序抵达”概念）
+ * @description Linepin · 拾线 极简线索路径矢量标本图
  * @created 2026-12-09
  * @updated 2026-12-09
  */

@@ -26,7 +26,7 @@ export const PROFILE = {
   headlineLine1: '少言，多造。',
   headlineLine2: '作品之外，别无注脚。',
   bio: 'Cerror。由前端步入 Agent 开发。这里不写简历，只陈列仍在演进的软件，与无人催促时记下的思考。',
-  now: '推进「纬舟 WeftPilot」桌面端与 Agent-Team 协作内核；闲时维护个人 Skills 与工具索引。',
+  now: '推进「Linepin · 拾线」本机 AI 开发工作台与 Agent-Team 协作内核；闲时维护个人 Skills 与工具索引。',
   sinceYear: '2017',
   copyrightYear: '2026',
   icpNumber: '京ICP备2025130821号',

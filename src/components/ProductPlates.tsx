@@ -22,7 +22,7 @@ interface ProductPlatesProps {
  */
 const ProductPlates: React.FC<ProductPlatesProps> = ({ theme, onSelectProduct }) => {
   const cerebro = PRODUCTS.find((p) => p.slug === 'cerebro3d') as ProductItem;
-  const weftpilot = PRODUCTS.find((p) => p.slug === 'weftpilot') as ProductItem;
+  const linepin = PRODUCTS.find((p) => p.slug === 'linepin') as ProductItem;
   const agentTeam = PRODUCTS.find((p) => p.slug === 'agent-team') as ProductItem;
   const archiveProducts = PRODUCTS.filter((p) => !p.featured);
 
@@ -81,22 +81,22 @@ const ProductPlates: React.FC<ProductPlatesProps> = ({ theme, onSelectProduct })
 
         {/* 右侧双层展台 */}
         <div className="plates-stack">
-          {/* 02 · 纬舟 WeftPilot 几何编织展台 */}
+          {/* 02 · Linepin · 拾线 几何编织展台 */}
           <article
             className="plate plate-surface"
             role="button"
             tabIndex={0}
-            onClick={() => onSelectProduct(weftpilot.slug)}
+            onClick={() => onSelectProduct(linepin.slug)}
             onKeyDown={(e) => {
               if (e.key === 'Enter' || e.key === ' ') {
                 e.preventDefault();
-                onSelectProduct(weftpilot.slug);
+                onSelectProduct(linepin.slug);
               }
             }}
           >
             <div className="plate-top-meta tabular">
               <span>
-                {weftpilot.index} · {weftpilot.year}
+                {linepin.index} · {linepin.year}
               </span>
               <span>DESKTOP</span>
             </div>
@@ -105,8 +105,8 @@ const ProductPlates: React.FC<ProductPlatesProps> = ({ theme, onSelectProduct })
 
             <div className="plate-copy-row">
               <div className="plate-copy">
-                <h3 className="plate-name">{weftpilot.name}</h3>
-                <p className="plate-desc">{weftpilot.summary}</p>
+                <h3 className="plate-name">{linepin.name}</h3>
+                <p className="plate-desc">{linepin.summary}</p>
               </div>
               <span className="plate-arrow tabular" aria-hidden="true">
                 →

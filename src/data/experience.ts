@@ -24,9 +24,9 @@ export const EXPERIENCES: ExperienceEntry[] = [
   {
     period: '2026 — 至今',
     role: 'Agent 开发',
-    context: 'WeftPilot · Agent Team · MCP / CLI',
+    context: 'Linepin · Agent Team · MCP / CLI',
     summary:
-      '由前端步入 Agent 工程，以飞书与终端 CLI 搭起多 Agent 生产内核 Agent Team，并向本地桌面工作台「纬舟 WeftPilot」收束。',
+      '由前端步入 Agent 工程，以飞书与终端 CLI 搭起多 Agent 生产内核 Agent Team，并向本机 AI 开发工作台「Linepin · 拾线」收束。',
   },
   {
     period: '2024 — 2025',
