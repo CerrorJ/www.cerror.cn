@@ -26,7 +26,7 @@ export const EXPERIENCES: ExperienceEntry[] = [
     role: 'Agent 开发',
     context: 'Linepin · Agent Team · MCP / CLI',
     summary:
-      '由前端步入 Agent 工程，以飞书与终端 CLI 搭起多 Agent 生产内核 Agent Team，并向本机 AI 开发工作台「Linepin · 拾线」收束。',
+      '聚焦 Agent 开发，以飞书与终端 CLI 搭起多 Agent 生产内核 Agent Team，并向本机 AI 开发工作台「Linepin · 拾线」收束。',
   },
   {
     period: '2024 — 2025',

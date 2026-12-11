@@ -25,7 +25,7 @@ export const PROFILE = {
   location: '北京',
   headlineLine1: '少言，多造。',
   headlineLine2: '作品之外，别无注脚。',
-  bio: 'Cerror。由前端步入 Agent 开发。这里不写简历，只陈列仍在演进的软件，与无人催促时记下的思考。',
+  bio: 'Cerror。做 Agent 开发，偏爱安静而有秩序的系统。这里不写简历，只留仍在演进的作品，与无人催促时的手记。',
   now: '推进「Linepin · 拾线」本机 AI 开发工作台与 Agent-Team 协作内核；闲时维护个人 Skills 与工具索引。',
   sinceYear: '2017',
   copyrightYear: '2026',
