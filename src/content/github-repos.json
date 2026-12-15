@@ -1,7 +1,7 @@
 {
   "user": "CerrorJ",
-  "syncedAt": "2026-12-14",
-  "count": 5,
+  "syncedAt": "2026-12-15",
+  "count": 4,
   "repos": [
     {
       "name": "Agent-Team",
@@ -35,17 +35,6 @@
       "repoUrl": "https://github.com/CerrorJ/cerror-skills-tools-agents",
       "createdYear": "2026",
       "pushedAt": "2026-12-11"
-    },
-    {
-      "name": "vue3-three-editor",
-      "fullName": "CerrorJ/vue3-three-editor",
-      "description": "",
-      "language": "TypeScript",
-      "topics": [],
-      "stars": 0,
-      "repoUrl": "https://github.com/CerrorJ/vue3-three-editor",
-      "createdYear": "2025",
-      "pushedAt": "2026-12-10"
     },
     {
       "name": "Cerebro3D",
