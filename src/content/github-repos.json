@@ -1,8 +1,80 @@
 {
   "user": "CerrorJ",
   "syncedAt": "2026-12-16",
-  "count": 4,
+  "count": 6,
   "repos": [
+    {
+      "name": "Cerebro3D-SDK",
+      "fullName": "CerrorJ/Cerebro3D-SDK",
+      "description": "面向业务团队的浏览器端 Web 3D SDK — 基于 Three.js，通过统一入口 CerebroEngine 提供模型加载、交互拾取、材质动画、测量标注与 WebGL/WebGPU 渲染能力 | Web 3D SDK built on Three.js with a unified CerebroEngine facade | 文档：https://cerebro3d-sdk.cerror.cn",
+      "language": "TypeScript",
+      "topics": [
+        "3d",
+        "3d-engine",
+        "3d-viewer",
+        "gltf",
+        "rapier",
+        "sdk",
+        "threejs",
+        "typescript",
+        "webgl",
+        "webgpu",
+        "webxr"
+      ],
+      "stars": 0,
+      "homepage": "https://cerebro3d-sdk.cerror.cn",
+      "repoUrl": "https://github.com/CerrorJ/Cerebro3D-SDK",
+      "createdYear": "2026",
+      "pushedAt": "2026-12-16"
+    },
+    {
+      "name": "Cerebro3D_SDK_Tutorial",
+      "fullName": "CerrorJ/Cerebro3D_SDK_Tutorial",
+      "description": "Cerebro3D SDK 1.0.0 官方中文权威指南与交互式演练场 — 基于 Vue 3 + VitePress，完整覆盖 445 项公开 API、31 个门面、可运行 3D/WebGPU/XR 示例与工程生命周期实践 | Official Chinese interactive tutorial & full API reference for Cerebro3D SDK 1.0.0",
+      "language": "JavaScript",
+      "topics": [
+        "3d",
+        "cerebro3d",
+        "documentation",
+        "gltf",
+        "threejs",
+        "tutorial",
+        "typescript",
+        "vitepress",
+        "vue3",
+        "webgl",
+        "webgpu",
+        "webxr"
+      ],
+      "stars": 0,
+      "homepage": "https://cerebro3d-sdk.cerror.cn",
+      "repoUrl": "https://github.com/CerrorJ/Cerebro3D_SDK_Tutorial",
+      "createdYear": "2026",
+      "pushedAt": "2026-12-16"
+    },
+    {
+      "name": "Cerebro3D",
+      "fullName": "CerrorJ/Cerebro3D",
+      "description": "浏览器端 Web3D 创作、棚拍布光与交互交付工作台 — 支持 GLB/FBX/OBJ、PBR 物理材质、关键帧动画、无代码交互与多格式导出 | Browser-based Web3D Studio powered by Three.js & React Three Fiber",
+      "language": "TypeScript",
+      "topics": [
+        "3d-editor",
+        "gltf",
+        "pbr",
+        "react",
+        "react-three-fiber",
+        "threejs",
+        "typescript",
+        "vite",
+        "web3d",
+        "webgl"
+      ],
+      "stars": 3,
+      "homepage": "https://cerebro3d.cerror.cn/",
+      "repoUrl": "https://github.com/CerrorJ/Cerebro3D",
+      "createdYear": "2025",
+      "pushedAt": "2026-12-16"
+    },
     {
       "name": "Agent-Team",
       "fullName": "CerrorJ/Agent-Team",
@@ -34,17 +106,6 @@
       "stars": 0,
       "repoUrl": "https://github.com/CerrorJ/cerror-skills-tools-agents",
       "createdYear": "2026",
-      "pushedAt": "2026-12-16"
-    },
-    {
-      "name": "Cerebro3D",
-      "fullName": "CerrorJ/Cerebro3D",
-      "description": "一个强大的基于 React Three Fiber 的在线 3D 编辑器",
-      "language": "TypeScript",
-      "topics": [],
-      "stars": 3,
-      "repoUrl": "https://github.com/CerrorJ/Cerebro3D",
-      "createdYear": "2025",
       "pushedAt": "2026-12-16"
     }
   ]
