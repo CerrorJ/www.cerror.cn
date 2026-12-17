@@ -1,32 +1,8 @@
 {
   "user": "CerrorJ",
-  "syncedAt": "2026-12-16",
+  "syncedAt": "2026-12-17",
   "count": 6,
   "repos": [
-    {
-      "name": "Cerebro3D-SDK",
-      "fullName": "CerrorJ/Cerebro3D-SDK",
-      "description": "面向业务团队的浏览器端 Web 3D SDK — 基于 Three.js，通过统一入口 CerebroEngine 提供模型加载、交互拾取、材质动画、测量标注与 WebGL/WebGPU 渲染能力 | Web 3D SDK built on Three.js with a unified CerebroEngine facade | 文档：https://cerebro3d-sdk.cerror.cn",
-      "language": "TypeScript",
-      "topics": [
-        "3d",
-        "3d-engine",
-        "3d-viewer",
-        "gltf",
-        "rapier",
-        "sdk",
-        "threejs",
-        "typescript",
-        "webgl",
-        "webgpu",
-        "webxr"
-      ],
-      "stars": 0,
-      "homepage": "https://cerebro3d-sdk.cerror.cn",
-      "repoUrl": "https://github.com/CerrorJ/Cerebro3D-SDK",
-      "createdYear": "2026",
-      "pushedAt": "2026-12-16"
-    },
     {
       "name": "Cerebro3D_SDK_Tutorial",
       "fullName": "CerrorJ/Cerebro3D_SDK_Tutorial",
@@ -49,6 +25,30 @@
       "stars": 0,
       "homepage": "https://cerebro3d-sdk.cerror.cn",
       "repoUrl": "https://github.com/CerrorJ/Cerebro3D_SDK_Tutorial",
+      "createdYear": "2026",
+      "pushedAt": "2026-12-17"
+    },
+    {
+      "name": "Cerebro3D-SDK",
+      "fullName": "CerrorJ/Cerebro3D-SDK",
+      "description": "面向业务团队的浏览器端 Web 3D SDK — 基于 Three.js，通过统一入口 CerebroEngine 提供模型加载、交互拾取、材质动画、测量标注与 WebGL/WebGPU 渲染能力 | Web 3D SDK built on Three.js with a unified CerebroEngine facade | 文档：https://cerebro3d-sdk.cerror.cn",
+      "language": "TypeScript",
+      "topics": [
+        "3d",
+        "3d-engine",
+        "3d-viewer",
+        "gltf",
+        "rapier",
+        "sdk",
+        "threejs",
+        "typescript",
+        "webgl",
+        "webgpu",
+        "webxr"
+      ],
+      "stars": 0,
+      "homepage": "https://cerebro3d-sdk.cerror.cn",
+      "repoUrl": "https://github.com/CerrorJ/Cerebro3D-SDK",
       "createdYear": "2026",
       "pushedAt": "2026-12-16"
     },
