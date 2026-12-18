@@ -4,6 +4,28 @@
   "count": 6,
   "repos": [
     {
+      "name": "Agent-Team",
+      "fullName": "CerrorJ/Agent-Team",
+      "description": "把飞书变成 Claude Code / Codex 的多 Agent 协作指挥台。",
+      "language": "TypeScript",
+      "topics": [],
+      "stars": 0,
+      "repoUrl": "https://github.com/CerrorJ/Agent-Team",
+      "createdYear": "2026",
+      "pushedAt": "2026-12-18"
+    },
+    {
+      "name": "linepin",
+      "fullName": "CerrorJ/linepin",
+      "description": "Linepin · 拾线 — 面向个人与小团队的本机 AI 开发工作台",
+      "language": "TypeScript",
+      "topics": [],
+      "stars": 0,
+      "repoUrl": "https://github.com/CerrorJ/linepin",
+      "createdYear": "2026",
+      "pushedAt": "2026-12-18"
+    },
+    {
       "name": "Cerebro3D_SDK_Tutorial",
       "fullName": "CerrorJ/Cerebro3D_SDK_Tutorial",
       "description": "Cerebro3D SDK 1.0.0 官方中文权威指南与交互式演练场 — 基于 Vue 3 + VitePress，完整覆盖 445 项公开 API、31 个门面、可运行 3D/WebGPU/XR 示例与工程生命周期实践 | Official Chinese interactive tutorial & full API reference for Cerebro3D SDK 1.0.0",
@@ -25,17 +47,6 @@
       "stars": 0,
       "homepage": "https://cerebro3d-sdk.cerror.cn",
       "repoUrl": "https://github.com/CerrorJ/Cerebro3D_SDK_Tutorial",
-      "createdYear": "2026",
-      "pushedAt": "2026-12-17"
-    },
-    {
-      "name": "linepin",
-      "fullName": "CerrorJ/linepin",
-      "description": "Linepin · 拾线 — 面向个人与小团队的本机 AI 开发工作台",
-      "language": "TypeScript",
-      "topics": [],
-      "stars": 0,
-      "repoUrl": "https://github.com/CerrorJ/linepin",
       "createdYear": "2026",
       "pushedAt": "2026-12-17"
     },
@@ -84,17 +95,6 @@
       "homepage": "https://cerebro3d.cerror.cn/",
       "repoUrl": "https://github.com/CerrorJ/Cerebro3D",
       "createdYear": "2025",
-      "pushedAt": "2026-12-16"
-    },
-    {
-      "name": "Agent-Team",
-      "fullName": "CerrorJ/Agent-Team",
-      "description": "把飞书变成 Claude Code / Codex 的多 Agent 协作指挥台。",
-      "language": "TypeScript",
-      "topics": [],
-      "stars": 0,
-      "repoUrl": "https://github.com/CerrorJ/Agent-Team",
-      "createdYear": "2026",
       "pushedAt": "2026-12-16"
     },
     {
