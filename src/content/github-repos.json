@@ -4,17 +4,6 @@
   "count": 6,
   "repos": [
     {
-      "name": "Agent-Team",
-      "fullName": "CerrorJ/Agent-Team",
-      "description": "把飞书变成 Claude Code / Codex 的多 Agent 协作指挥台。",
-      "language": "TypeScript",
-      "topics": [],
-      "stars": 0,
-      "repoUrl": "https://github.com/CerrorJ/Agent-Team",
-      "createdYear": "2026",
-      "pushedAt": "2026-12-20"
-    },
-    {
       "name": "linepin",
       "fullName": "CerrorJ/linepin",
       "description": "Linepin · 拾线 — 面向个人与小团队的本机 AI 开发工作台",
@@ -22,6 +11,17 @@
       "topics": [],
       "stars": 0,
       "repoUrl": "https://github.com/CerrorJ/linepin",
+      "createdYear": "2026",
+      "pushedAt": "2026-12-21"
+    },
+    {
+      "name": "Agent-Team",
+      "fullName": "CerrorJ/Agent-Team",
+      "description": "把飞书变成 Claude Code / Codex 的多 Agent 协作指挥台。",
+      "language": "TypeScript",
+      "topics": [],
+      "stars": 0,
+      "repoUrl": "https://github.com/CerrorJ/Agent-Team",
       "createdYear": "2026",
       "pushedAt": "2026-12-20"
     },
