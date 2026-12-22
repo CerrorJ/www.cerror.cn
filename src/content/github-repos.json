@@ -1,8 +1,19 @@
 {
   "user": "CerrorJ",
-  "syncedAt": "2026-12-21",
+  "syncedAt": "2026-12-22",
   "count": 6,
   "repos": [
+    {
+      "name": "cerror-skills-tools-agents",
+      "fullName": "CerrorJ/cerror-skills-tools-agents",
+      "description": "个人 Skills、Tools 与 Agents 资源目录，按用途整理技能、实用工具和 Agent 开发及协作项目。",
+      "language": "Python",
+      "topics": [],
+      "stars": 0,
+      "repoUrl": "https://github.com/CerrorJ/cerror-skills-tools-agents",
+      "createdYear": "2026",
+      "pushedAt": "2026-12-22"
+    },
     {
       "name": "linepin",
       "fullName": "CerrorJ/linepin",
@@ -95,17 +106,6 @@
       "homepage": "https://cerebro3d.cerror.cn/",
       "repoUrl": "https://github.com/CerrorJ/Cerebro3D",
       "createdYear": "2025",
-      "pushedAt": "2026-12-16"
-    },
-    {
-      "name": "cerror-skills-tools-agents",
-      "fullName": "CerrorJ/cerror-skills-tools-agents",
-      "description": "个人 Skills、Tools 与 Agents 资源目录，按用途整理技能、实用工具和 Agent 开发及协作项目。",
-      "language": "",
-      "topics": [],
-      "stars": 0,
-      "repoUrl": "https://github.com/CerrorJ/cerror-skills-tools-agents",
-      "createdYear": "2026",
       "pushedAt": "2026-12-16"
     }
   ]
