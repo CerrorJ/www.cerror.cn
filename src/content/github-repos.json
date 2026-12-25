@@ -4,17 +4,6 @@
   "count": 6,
   "repos": [
     {
-      "name": "cerror-skills-tools-agents",
-      "fullName": "CerrorJ/cerror-skills-tools-agents",
-      "description": "个人 Skills、Tools 与 Agents 资源目录，按用途整理技能、实用工具和 Agent 开发及协作项目。",
-      "language": "Python",
-      "topics": [],
-      "stars": 0,
-      "repoUrl": "https://github.com/CerrorJ/cerror-skills-tools-agents",
-      "createdYear": "2026",
-      "pushedAt": "2026-12-24"
-    },
-    {
       "name": "Agent-Team",
       "fullName": "CerrorJ/Agent-Team",
       "description": "把飞书变成 Claude Code / Codex 的多 Agent 协作指挥台。",
@@ -23,7 +12,7 @@
       "stars": 0,
       "repoUrl": "https://github.com/CerrorJ/Agent-Team",
       "createdYear": "2026",
-      "pushedAt": "2026-12-24"
+      "pushedAt": "2026-12-25"
     },
     {
       "name": "linepin",
@@ -33,6 +22,17 @@
       "topics": [],
       "stars": 0,
       "repoUrl": "https://github.com/CerrorJ/linepin",
+      "createdYear": "2026",
+      "pushedAt": "2026-12-25"
+    },
+    {
+      "name": "cerror-skills-tools-agents",
+      "fullName": "CerrorJ/cerror-skills-tools-agents",
+      "description": "个人 Skills、Tools 与 Agents 资源目录，按用途整理技能、实用工具和 Agent 开发及协作项目。",
+      "language": "Python",
+      "topics": [],
+      "stars": 0,
+      "repoUrl": "https://github.com/CerrorJ/cerror-skills-tools-agents",
       "createdYear": "2026",
       "pushedAt": "2026-12-24"
     },
